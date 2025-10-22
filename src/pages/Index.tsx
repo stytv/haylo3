@@ -1,27 +1,23 @@
 import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import HowItWorks from "@/components/HowItWorks";
-import AIAssistant from "@/components/AIAssistant";
-import Testimonials from "@/components/Testimonials";
-import Fundraising from "@/components/Fundraising";
-import AILeads from "@/components/AILeads";
-import FAQ from "@/components/FAQ";
+import AceternityHero from "@/components/AceternityHero";
+import AceternityFeatures from "@/components/AceternityFeatures";
+import AceternityCarouselSection from "@/components/AceternityCarousel";
+import AceternityTestimonials from "@/components/AceternityTestimonials";
+import AceternityCTA from "@/components/AceternityCTA";
+import AceternityDock from "@/components/AceternityDock";
 import Footer from "@/components/Footer";
-import FloatingChatbot from "@/components/FloatingChatbot";
 
 const Index = () => {
   return (
     <div className="min-h-screen">
       <Navbar />
-      <HeroSection />
-      <HowItWorks />
-      <AIAssistant />
-      <AILeads />
-      <Testimonials />
-      <Fundraising />
-      <FAQ />
+      <AceternityHero />
+      <AceternityFeatures />
+      <AceternityCarouselSection />
+      <AceternityTestimonials />
+      <AceternityCTA />
       <Footer />
-      <FloatingChatbot />
+      <AceternityDock />
     </div>
   );
 };

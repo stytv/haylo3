@@ -2,18 +2,22 @@ import { Button } from "@/components/ui/button";
 import { Menu } from "lucide-react";
 import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
+import { motion } from "framer-motion";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav
+    <motion.nav
+      initial={{ y: -100 }}
+      animate={{ y: 0 }}
+      transition={{ duration: 0.5 }}
       className="
         fixed top-0 left-0 right-0 z-50
-        backdrop-blur-lg
+        backdrop-blur-xl
         border-b
-        border-[hsl(var(--border))]
-        bg-[hsl(var(--background)/0.8)]
+        border-neutral-200 dark:border-neutral-800
+        bg-white/80 dark:bg-black/80
         transition-colors duration-300
       "
     >
@@ -128,7 +132,7 @@ const Navbar = () => {
           </div>
         )}
       </div>
-    </nav>
+    </motion.nav>
   );
 };
 
