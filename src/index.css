@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base Background / Text */
+    --background: 0 0% 95%; /* Slightly warmer off-white for depth */
+    --foreground: 240 8% 12%; /* Darker text for elegance */
+
+    --card: 0 0% 100%; /* Crisp white cards */
+    --card-foreground: 240 8% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 8% 12%;
+
+    /* Premium WhatsApp Green - deeper & richer */
+    --primary: 142 80% 32%; 
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 142 85% 50%;
+
+    /* Premium Meta Blue - richer & elegant */
+    --secondary: 214 90% 42%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-glow: 214 95% 60%;
+
+    /* Muted / Background elements */
+    --muted: 240 6% 90%; /* Warmer soft gray */
+    --muted-foreground: 240 7% 35%;
+
+    /* Accents */
+    --accent: 214 100% 52%; /* More vibrant accent */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 80% 50%; /* Deeper red for danger */
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 5% 85%; /* Slightly darker border */
+    --input: 240 5% 85%;
+    --ring: 142 80% 32%;
+
+    --radius: 0.75rem;
+
+    /* Premium Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(142 80% 32%) 0%, hsl(142 90% 50%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(214 90% 42%) 0%, hsl(221 80% 52%) 100%);
+    --gradient-rainbow: linear-gradient(135deg, #EA4335 0%, #FBBC04 20%, #34A853 40%, #4285F4 60%, #8B5CF6 80%, #EC4899 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(0 0% 95%) 0%, hsl(0 0% 93%) 100%);
+    --gradient-premium: linear-gradient(135deg, hsl(142 80% 32%) 0%, hsl(214 90% 42%) 50%, hsl(271 90% 60%) 100%);
+
+    /* Shadows & Glows */
+    --shadow-glow-primary: 0 12px 50px hsl(142 80% 32% / 0.5);
+    --shadow-glow-secondary: 0 12px 50px hsl(214 90% 42% / 0.5);
+    --shadow-elegant: 0 25px 60px -15px hsl(240 8% 12% / 0.15);
+    --shadow-premium: 0 35px 70px -10px hsl(240 8% 12% / 0.25);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  /* Dark theme stays mostly the same */
+  .dark {
+    --background: 240 10% 4%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 7%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 7%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 142 76% 50%;
+    --primary-foreground: 240 10% 3.9%;
+    --primary-glow: 142 76% 60%;
+
+    --secondary: 214 100% 60%;
+    --secondary-foreground: 240 10% 3.9%;
+    --secondary-glow: 214 100% 70%;
+
+    --muted: 240 4% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 240 3% 15%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 3% 15%;
+    --input: 240 3% 15%;
+    --ring: 142 76% 48%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(142 76% 50%) 0%, hsl(142 86% 60%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(214 100% 60%) 0%, hsl(221 83% 65%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(240 10% 4%) 0%, hsl(240 10% 7%) 100%);
+    --gradient-premium: linear-gradient(135deg, hsl(142 76% 50%) 0%, hsl(214 100% 60%) 50%, hsl(271 91% 70%) 100%);
+
+    --shadow-glow-primary: 0 8px 32px hsl(142 76% 50% / 0.5);
+    --shadow-glow-secondary: 0 8px 32px hsl(214 100% 60% / 0.5);
+    --shadow-elegant: 0 20px 60px -15px hsl(0 0% 0% / 0.7);
+    --shadow-premium: 0 25px 50px -12px hsl(0 0% 0% / 0.8);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
